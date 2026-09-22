@@ -1,7 +1,3 @@
-Apotheosis
-End Remastered
-Farmers Delight
-
 Quark
 
 
@@ -12,5 +8,3 @@ Fast Leaf Decay
 Controlling
 Inventory Tweaks Refoxed
 
----
-Homesteads Villager Expansion

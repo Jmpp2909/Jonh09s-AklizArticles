@@ -1,15 +1,10 @@
 SKETCH
-Title: Beyond Vanilla: 10 Minecraft Mods You'll Never Play Without Again
+Title: Vanilla Perfected: 10 Mods That Should Be In The Base Game
 
 Hook/Intro
-Is your world feeling a bit empty? Do you find yourself doing the same thing over and over again? Well look no further, because today I bring 10 mods that will overhaul your game in such a way you'll wonder how you ever played Minecraft without them.
+Do you love Vanilla Minecraft, but feel like there is some stuff that could use a little polish? Maybe you sometimes think: "Man, I wish they improved this feature". Well, look no further, because today I'm bringing you 10 simple mods that improve gameplay in such a seamless way, you'll wonder how they aren't part of the base game. 
 
 Section :
-
-Topic Examples: 
-Evolution of x
-Community
-Content Creators
 
 
 Conclusion: 
