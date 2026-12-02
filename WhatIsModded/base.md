@@ -2,7 +2,7 @@ SKETCH
 Title:All You Need To Know About Modded Minecraft
 
 Hook/Intro
-If you have questions such as: "What is Modded Minecraft?", "Why is it so popular?" and "How do I play with mods?"; then you came to the right place! Because today I'm going to break down everything there is to know about Modded Minecraft; from where it started, all the way down to how you can start playing today! 
+What is Modded Minecraft? Why is it so popular? How do I play with mods? If you have these questions, then you've come to the right place! That's because today I'm going to break down everything there is to know about Modded Minecraft. By the end of this, you'll know where it started, what kinds of modifications there are (such as mods, resource packs, and data packs), and how to start playing the world of modded Minecraft.
 
 Approaches:
     Open with relatable scenario
